@@ -1,7 +1,7 @@
 # [Home](https://github.com/obstar/3M/wiki)
 ## sdgsdfgsfd
-# Add
-# Edit
+# [Add](https://github.com/obstar/3M/wiki/Add)
+# [Edit](https://github.com/obstar/3M/wiki/Edit)
 ## gsdgsg
 ## sgsgsgd
 ### asgas
