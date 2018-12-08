@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/obstar/3M/wiki)
 ## sdgsdfgsfd
 # Add
 # Edit
